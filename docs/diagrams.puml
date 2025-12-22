@@ -1,0 +1,16 @@
+@startuml
+' State diagram template for the game
+[*] --> MenuState
+MenuState --> PlayingState : START
+PlayingState --> PausedState : PAUSE
+PausedState --> PlayingState : RESUME
+PlayingState --> GameOverState : GAME_OVER
+GameOverState --> MenuState : BACK_TO_MENU
+
+' Player states
+IdleState --> RunningState : LEFT/RIGHT
+RunningState --> JumpingState : JUMP
+JumpingState --> IdleState : LAND
+Any --> DyingState : HIT
+
+@enduml

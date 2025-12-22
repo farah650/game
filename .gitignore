@@ -1,0 +1,38 @@
+# Fichiers compilés
+*.class
+*.jar
+*.war
+*.ear
+
+# Répertoires de build
+/build/
+/out/
+/dist/
+/target/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.gradle/
+.venv/
+
+# Logs
+*.log
+log4j2.xml
+
+# Archives
+*.zip
+*.tar.gz
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.orig
